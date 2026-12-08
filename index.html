@@ -23,7 +23,7 @@ img.brandmark{width:auto;height:68px;object-fit:contain}.footer-logo{width:auto;
 <div class="promise"><div class="wrap"><div class="promise-item"><span class="symbol">✧</span> Personalized Planning</div><div class="promise-item"><span class="symbol">❖</span> End-to-End Management</div><div class="promise-item"><span class="symbol">✿</span> Cultural Understanding</div><div class="promise-item"><span class="symbol">◎</span> Atlanta & Beyond</div></div></div>
 <section class="section" id="about"><div class="wrap intro"><div><div class="intro-photos"><img class="main" id="aboutMain" src="media/indian-preview.jpg" alt="Illustrative Indian wedding portrait" loading="lazy"><img class="small" id="aboutSmall" src="media/mandap-preview.jpg" alt="Illustrative floral wedding mandap" loading="lazy"><div class="tag">Thoughtfully planned.</div></div><div class="preview-label" id="aboutPreview">Illustrative imagery — replace with Sia Events photography.</div></div><div class="intro-copy"><div class="eyebrow">About Sia Events</div><h2>Your Vision.<br>Our Expertise.<br><em>Extraordinary Experiences.</em></h2><p>At Sia Events, we turn ideas into experiences worth remembering. Based in Atlanta, Georgia, we are a full-service event planning, management, production, and experiential marketing company.</p><p>From Indian weddings and intimate social celebrations to cultural productions, concerts, corporate gatherings and brand experiences, we bring together creativity and execution to create events that inspire, connect, and celebrate.</p><a class="btn outline" href="#approach">Discover Our Approach <span class="arrow">↗</span></a></div></div></section>
 <section class="section services" id="services"><div class="wrap"><div class="section-head center"><div class="eyebrow">Our Expertise</div><h2>Every Occasion, <em>Beautifully Planned.</em></h2><p>Discover our complete range of planning, production and marketing services, designed around your vision.</p></div><div class="service-grid" id="serviceGrid"></div></div></section>
-<section class="section" id="portfolio"><div class="wrap"><div class="section-head center"><div class="eyebrow">Our Portfolio</div><h2>Moments Worth <em>Remembering.</em></h2><p>Explore weddings, live entertainment, corporate gatherings, special events and creative experiences.</p></div><div id="gallery"><div class="filters" id="filters" aria-label="Filter event portfolio"></div><div class="filters" id="mediaFilters" aria-label="Filter media type"></div><div class="gallery-grid" id="galleryGrid"></div><p class="portfolio-note" id="portfolioNote">Illustrative preview photography. Actual Sia Events project media can be added to this gallery.</p></div><div class="center"><a class="btn outline" href="https://www.instagram.com/siaeventsofficial/" target="_blank" rel="noopener">Explore Our Instagram ↗</a></div></div></section>
+<section class="section" id="portfolio"><div class="wrap"><div class="section-head center"><div class="eyebrow">Our Portfolio</div><h2>Moments Worth <em>Remembering.</em></h2><p>Explore weddings, live entertainment, corporate gatherings, special events and creative experiences.</p></div><div id="gallery"><div class="filters" id="filters" aria-label="Filter event portfolio"></div><div class="filters" id="mediaFilters" aria-label="Filter media type"></div><div class="gallery-grid" id="galleryGrid"></div><p class="portfolio-note" id="portfolioNote"></p></div><div class="center"><a class="btn outline" href="https://www.instagram.com/siaeventsofficial/" target="_blank" rel="noopener">Explore Our Instagram ↗</a></div></div></section>
 <section class="section process" id="approach"><div class="wrap"><div class="section-head center"><div class="eyebrow">Our Approach</div><h2>From the First Idea <em>to the Final Detail.</em></h2><p>A thoughtful five-stage process for seamless event execution.</p></div><div class="steps" id="steps"></div></div></section>
 <section class="section" id="why"><div class="wrap"><div class="section-head center"><div class="eyebrow">The Sia Difference</div><h2>Why Choose <em>Sia Events?</em></h2><p>Creative vision, professional coordination and a client-focused approach.</p></div><div class="values-grid" id="values"></div><div class="mission"><div><h3>Our Vision</h3><p>To become a recognized and trusted event management and experiential marketing company, known for creativity, professionalism, innovation and exceptional execution. We aspire to connect communities, celebrate cultures and inspire audiences.</p></div><div><h3>Our Mission</h3><p>To deliver exceptional experiences through creative concepts, strategic planning, seamless coordination and professional execution, simplifying event planning while creating lasting memories.</p></div></div></div></section>
 <section class="testimonial" id="testimonials" hidden><div class="wrap"><div class="eyebrow" style="justify-content:center">Kind Words</div><h2>From Our <em>Clients.</em></h2><div id="testimonialList"></div></div></section>
@@ -38,10 +38,28 @@ const SITE = {
   heroVideo: 'header.mp4', // e.g. 'media/sia-highlight.mp4' (leave blank to display a photo)
   heroPoster: '', // e.g. 'media/hero-wedding.jpg'
   aboutPhotos: [], // e.g. ['media/about-wedding.jpg','media/about-decor.jpg']
-  servicePhotos: {}, // e.g. { weddings:'media/wedding.jpg', concerts:'media/concert.jpg' }
-  // Portfolio entries: {title:'Actual event name', category:'weddings', type:'photo', src:'media/event.jpg'}
-  // Video entries: {title:'Actual highlight reel',category:'weddings',type:'video',src:'media/highlight.mp4',poster:'media/highlight.jpg'}
-  portfolio: [],
+  servicePhotos: {
+    weddings:  'media/sia-wedding-ceremony.jpg',
+    concerts:  'media/sia-concert-stage.jpg',
+    corporate: 'media/sia-event-crowd.jpg',
+    expos:     'media/sia-expo-wedding.jpg',
+    marketing: 'media/sia-expo-vendor.jpg'
+  },
+  portfolio: [
+    {title:'SR Wedding Ceremony',              category:'weddings',  type:'photo', src:'media/sia-wedding-ceremony.jpg'},
+    {title:'Bridal Mehndi Celebration',        category:'weddings',  type:'photo', src:'media/sia-wedding-bride.jpg'},
+    {title:'BAPS Wedding',                     category:'weddings',  type:'photo', src:'media/sia-wedding-baps.jpg'},
+    {title:'Wedding Venue Décor',              category:'decor',     type:'photo', src:'media/sia-wedding-venue.jpg'},
+    {title:'Prabhudeva Live – Stage',          category:'concerts',  type:'photo', src:'media/sia-concert-stage.jpg'},
+    {title:'Prabhudeva Live – Cultural Performers', category:'concerts', type:'photo', src:'media/sia-concert-dancers.jpg'},
+    {title:'Prabhudeva Live – Production Crew', category:'concerts', type:'photo', src:'media/sia-concert-crew.jpg'},
+    {title:'New Year Gala 2026',               category:'corporate', type:'photo', src:'media/sia-event-crowd.jpg'},
+    {title:'New Year Event – Formal Celebration', category:'corporate', type:'photo', src:'media/sia-event-formal.jpg'},
+    {title:'Atlanta Cultural Festival',        category:'corporate', type:'photo', src:'media/sia-community-festival.jpg'},
+    {title:'Marriott Wedding Expo',            category:'expos',     type:'photo', src:'media/sia-expo-wedding.jpg'},
+    {title:'Wedding Expo – Vendor Showcase',   category:'expos',     type:'photo', src:'media/sia-expo-vendor.jpg'},
+    {title:'Wedding Expo – Event Booth',       category:'expos',     type:'photo', src:'media/sia-expo-booth.jpg'},
+  ],
   // Testimonials must be genuine and approved: {quote:'...',name:'...'}
   testimonials: [],
   inquiryEndpoint: '', // optional HTTPS POST endpoint accepting JSON; blank uses email draft
